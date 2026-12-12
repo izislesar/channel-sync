@@ -1,0 +1,12 @@
+{
+  "update_id": 42,
+  "channel_post": {
+    "message_id": 101,
+    "chat": {"id": -1001234567890, "type": "channel", "username": "sample_channel"},
+    "text": "🔥 Важная новость\nПодробнее",
+    "entities": [
+      {"type": "bold", "offset": 3, "length": 14},
+      {"type": "text_link", "offset": 18, "length": 9, "url": "https://example.com/news"}
+    ]
+  }
+}
